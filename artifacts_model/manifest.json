@@ -1,0 +1,7 @@
+{
+    "embeddings": "movie_embeddings.npy",
+    "faiss_index": "faiss_index.bin",
+    "movies": "movies.csv",
+    "ratings": "ratings.csv",
+    "embedding_model": "all-MiniLM-L6-v2"
+}

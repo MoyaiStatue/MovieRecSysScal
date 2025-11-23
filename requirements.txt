@@ -1,0 +1,12 @@
+torch==2.2.0+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+pandas
+numpy<2
+scikit-learn
+jinja2
+
+
